@@ -11,6 +11,3 @@ This prototype is part of a Data Visualization course final project. It shows ho
 - HTML, CSS, JavaScript
 - Data: MTA open data
 
-## Authors
-- Amarachi ([@oprah-mara](https://github.com/oprah-mara))
-- Cameron Jones
